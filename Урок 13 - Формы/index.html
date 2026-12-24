@@ -216,7 +216,13 @@
                 <option value="audit">Аудит кибербезопасности в компании</option>
                 <option value="consultation" selected>Консультация по кибербезопасности</option>
             </select>
-            <label for="low_priority">Не срочная задача:</label>
+            
+            <textarea name="message" id="message" rows="5" cols="50" spellcheck="false" class="form__big-text-field">
+            </textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Срочность задачи:</legend>
+                <label for="low_priority">Не срочная задача:</label>
             <input type="radio" name="priority" value="low" id="low_priority">
             <label for="medium_priority">Среднесрочная задача:</label>
             <input type="radio" name="priority" value="medium" id="medium_priority" checked>
@@ -224,8 +230,6 @@
             <input type="radio" name="priority" value="hight" id="hight_priority">
             <input type="hidden" name="source" value="" required>
             <label for="message">Сообщение:</label>
-            <textarea name="message" id="message" rows="5" cols="50" spellcheck="false" class="form__big-text-field">
-            </textarea>
             </fieldset>
             
             
